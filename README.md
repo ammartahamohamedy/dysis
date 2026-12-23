@@ -1,8 +1,9 @@
 # Dysis
 
-An I2P transport for [iroh](https://github.com/n0-computer/iroh). Dysis runs the
-[emissary](https://github.com/eepnet/emissary) I2P router inside your application,
-so iroh apps can connect over I2P without a separately installed router.
+An I2P transport for [iroh](https://github.com/n0-computer/iroh). iroh's QUIC
+connections run directly on I2P's native datagrams, with no TCP stream underneath.
+Dysis runs the [emissary](https://github.com/eepnet/emissary) I2P router inside
+your application, so users install one app.
 
 **Status:** proposal stage for an [NLnet Restack](https://nlnet.nl/restack/) grant.
 No code yet. Feedback welcome via issues.
