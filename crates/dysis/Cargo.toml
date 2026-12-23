@@ -1,0 +1,10 @@
+[package]
+name = "dysis"
+version = "0.0.2"
+description = "I2P transport for iroh: QUIC on native I2P datagrams, with the emissary router running in the app. Proposal stage, no code yet."
+readme = "../../README.md"
+keywords = ["i2p", "iroh", "transport", "privacy", "p2p"]
+categories = ["network-programming"]
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
